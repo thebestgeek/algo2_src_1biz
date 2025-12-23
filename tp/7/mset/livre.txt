@@ -1,0 +1,19 @@
+La programmation
+en C est
+souvent considérée
+comme une
+étape difficile
+dans l'apprentissage
+du développement
+informatique.
+Cependant,
+la maîtrise
+des pointeurs
+et de la
+mémoire permet
+d'écrire du
+code rapide
+et efficace.
+C
+la
+code

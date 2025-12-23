@@ -1,0 +1,3 @@
+In HTML, the @ sign is encoded
+as &#64;, &#x40;, or &commat;.
+In HTML, the @ sign &#64;, &#x40;
